@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saksham_DAA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">∑</span>
+      <div>
+        <h1>Saksham_DAA</h1>
+        <p class="sub">Answers grounded in <em>Introduction to Algorithms</em></p>
+      </div>
+    </div>
+    <span id="status" class="status">connecting…</span>
+  </header>
+
+  <details class="settings" id="settings">
+    <summary>Settings</summary>
+    <div class="settings-grid">
+      <label>Model
+        <select id="model"></select>
+      </label>
+      <label>Chunks (top-k)
+        <input id="topk" type="number" min="1" max="10" value="5">
+      </label>
+      <label>Chapter
+        <select id="chapter">
+          <option value="">All chapters</option>
+        </select>
+      </label>
+      <label>Content type
+        <select id="ctype">
+          <option value="">Any type</option>
+        </select>
+      </label>
+    </div>
+  </details>
+
+  <main id="chat" class="chat">
+    <div class="empty" id="empty">
+      <h2>Ask anything...</h2>
+      <div class="suggestions">
+        <button>Explain the partition step of quicksort</button>
+        <button>What is optimal substructure in dynamic programming?</button>
+        <button>How does Dijkstra's algorithm work?</button>
+        <button>What are the properties of a red-black tree?</button>
+      </div>
+    </div>
+  </main>
+
+  <form id="composer" class="composer">
+    <textarea id="input" rows="1" placeholder="Ask a question about algorithms…" autofocus></textarea>
+    <button type="submit" id="send">Send</button>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

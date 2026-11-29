@@ -1,0 +1,525 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 7 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+9 0 obj
+<< /Length 8095 >>
+stream
+0.080 0.150 0.280 rg
+45.00 716.89 505.28 80.00 re
+f
+0.200 0.500 0.950 rg
+45.00 716.89 6.00 80.00 re
+f
+0.600 0.780 1.000 rg
+BT /F2 9 Tf 61.00 770.89 Td (PROJECT DEMONSTRATION SCRIPT) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 17 Tf 61.00 748.89 Td (Saksham_DAA: 5-Minute Video Script) Tj ET
+0.850 0.900 0.980 rg
+BT /F3 9.5 Tf 61.00 730.89 Td (PyTorch Transformer from Scratch + CLRS Knowledge Base RAG with Ollama) Tj ET
+0.960 0.970 0.990 rg
+0.850 0.880 0.920 RG
+1 w
+45.00 662.89 161.76 36.00 re
+B
+0.100 0.500 0.300 rg
+45.00 662.89 4.00 36.00 re
+f
+0.400 0.450 0.550 rg
+BT /F2 7.5 Tf 55.00 684.89 Td (TOTAL DURATION) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 9.5 Tf 55.00 671.89 Td (5:00 Minutes \(300 sec\)) Tj ET
+0.960 0.970 0.990 rg
+0.850 0.880 0.920 RG
+1 w
+216.76 662.89 161.76 36.00 re
+B
+0.200 0.400 0.800 rg
+216.76 662.89 4.00 36.00 re
+f
+0.400 0.450 0.550 rg
+BT /F2 7.5 Tf 226.76 684.89 Td (TARGET AUDIENCE) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 9.5 Tf 226.76 671.89 Td (Faculty & Evaluators) Tj ET
+0.960 0.970 0.990 rg
+0.850 0.880 0.920 RG
+1 w
+388.52 662.89 161.76 36.00 re
+B
+0.500 0.200 0.600 rg
+388.52 662.89 4.00 36.00 re
+f
+0.400 0.450 0.550 rg
+BT /F2 7.5 Tf 398.52 684.89 Td (DELIVERY STYLE) Tj ET
+0.100 0.150 0.250 rg
+BT /F2 9.5 Tf 398.52 671.89 Td (Technical & Hands-On) Tj ET
+0.980 0.970 0.940 rg
+0.900 0.850 0.700 RG
+1 w
+45.00 570.89 505.28 76.00 re
+B
+0.600 0.400 0.050 rg
+BT /F2 8 Tf 55.00 633.89 Td ([PRE-FLIGHT CHECKLIST] BEFORE HITTING RECORD:) Tj ET
+0.250 0.200 0.100 rg
+BT /F1 8.5 Tf 59.00 621.89 Td ([ ]  Terminal 1: Start Ollama service \(ollama list, verify qwen2.5:3b or llama3 is available\).) Tj ET
+0.250 0.200 0.100 rg
+BT /F1 8.5 Tf 59.00 607.89 Td ([ ]  Terminal 2: Launch the web app \(cd Saksham_DAA; python app.py -> runs on http://localhost:8000\).) Tj ET
+0.250 0.200 0.100 rg
+BT /F1 8.5 Tf 59.00 593.89 Td ([ ]  Browser: Open http://localhost:8000 in Chrome/Edge; ensure top bar reads 'connected'.) Tj ET
+0.250 0.200 0.100 rg
+BT /F1 8.5 Tf 59.00 579.89 Td ([ ]  VS Code: Pin tabs for tokenizer.py, create_dataset.py, model.py, and ask_ollama.py.) Tj ET
+0.150 0.220 0.350 rg
+45.00 538.89 505.28 18.00 re
+f
+1.000 1.000 1.000 rg
+BT /F2 7.5 Tf 51.00 543.89 Td (ACT / TOPIC) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 7.5 Tf 261.00 543.89 Td (TIMESTAMP) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 7.5 Tf 346.00 543.89 Td (DURATION) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 7.5 Tf 411.00 543.89 Td (CORE GOAL) Tj ET
+0.980 0.990 1.000 rg
+0.850 0.880 0.920 RG
+0.5 w
+45.00 520.89 505.28 18.00 re
+B
+0.120 0.180 0.280 rg
+BT /F2 8 Tf 51.00 525.89 Td (Act 1: Hook & High-Level Overview) Tj ET
+0.150 0.400 0.850 rg
+BT /F2 8 Tf 261.00 525.89 Td (0:00 - 0:45) Tj ET
+0.250 0.300 0.400 rg
+BT /F1 8 Tf 346.00 525.89 Td (45 sec) Tj ET
+0.200 0.250 0.350 rg
+BT /F1 8 Tf 411.00 525.89 Td (Motivation & dual-track architecture) Tj ET
+0.930 0.950 0.980 rg
+0.850 0.880 0.920 RG
+0.5 w
+45.00 502.89 505.28 18.00 re
+B
+0.120 0.180 0.280 rg
+BT /F2 8 Tf 51.00 507.89 Td (Act 2: Custom PyTorch Transformer) Tj ET
+0.150 0.400 0.850 rg
+BT /F2 8 Tf 261.00 507.89 Td (0:45 - 2:00) Tj ET
+0.250 0.300 0.400 rg
+BT /F1 8 Tf 346.00 507.89 Td (75 sec) Tj ET
+0.200 0.250 0.350 rg
+BT /F1 8 Tf 411.00 507.89 Td (Tokenization, attention & causal mask) Tj ET
+0.980 0.990 1.000 rg
+0.850 0.880 0.920 RG
+0.5 w
+45.00 484.89 505.28 18.00 re
+B
+0.120 0.180 0.280 rg
+BT /F2 8 Tf 51.00 489.89 Td (Act 3: Knowledge Base & Ollama RAG) Tj ET
+0.150 0.400 0.850 rg
+BT /F2 8 Tf 261.00 489.89 Td (2:00 - 3:15) Tj ET
+0.250 0.300 0.400 rg
+BT /F1 8 Tf 346.00 489.89 Td (75 sec) Tj ET
+0.200 0.250 0.350 rg
+BT /F1 8 Tf 411.00 489.89 Td (BM25 retrieval & hallucination removal) Tj ET
+0.930 0.950 0.980 rg
+0.850 0.880 0.920 RG
+0.5 w
+45.00 466.89 505.28 18.00 re
+B
+0.120 0.180 0.280 rg
+BT /F2 8 Tf 51.00 471.89 Td (Act 4: Live Interactive Web Demo) Tj ET
+0.150 0.400 0.850 rg
+BT /F2 8 Tf 261.00 471.89 Td (3:15 - 4:30) Tj ET
+0.250 0.300 0.400 rg
+BT /F1 8 Tf 346.00 471.89 Td (75 sec) Tj ET
+0.200 0.250 0.350 rg
+BT /F1 8 Tf 411.00 471.89 Td (Real-time query, citations & UI features) Tj ET
+0.980 0.990 1.000 rg
+0.850 0.880 0.920 RG
+0.5 w
+45.00 448.89 505.28 18.00 re
+B
+0.120 0.180 0.280 rg
+BT /F2 8 Tf 51.00 453.89 Td (Act 5: Conclusion & Future Scope) Tj ET
+0.150 0.400 0.850 rg
+BT /F2 8 Tf 261.00 453.89 Td (4:30 - 5:00) Tj ET
+0.250 0.300 0.400 rg
+BT /F1 8 Tf 346.00 453.89 Td (30 sec) Tj ET
+0.200 0.250 0.350 rg
+BT /F1 8 Tf 411.00 453.89 Td (Key milestones & fine-tuning roadmap) Tj ET
+0.910 0.940 0.990 rg
+0.750 0.820 0.920 RG
+1 w
+45.00 406.89 505.28 24.00 re
+B
+0.150 0.400 0.900 rg
+45.00 406.89 4.00 24.00 re
+f
+0.100 0.180 0.350 rg
+BT /F2 9.5 Tf 57.00 413.89 Td (ACT 1: HOOK & PROJECT OVERVIEW) Tj ET
+0.150 0.450 0.850 rg
+BT /F2 8.5 Tf 430.28 413.89 Td (0:00 - 0:45 \(45s\)) Tj ET
+0.950 0.980 1.000 rg
+0.700 0.850 0.950 RG
+1 w
+45.00 350.89 505.28 46.00 re
+B
+0.020 0.450 0.700 rg
+BT /F2 8 Tf 55.00 383.89 Td ([SCREEN CUE] WHAT TO SHOW ON SCREEN:) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 370.89 Td (* Show the web browser with http://localhost:8000 open \(Saksham_DAA header visible\).) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 357.89 Td (* Keep the mouse steady, show the clean UI and textbook subtitle.) Tj ET
+0.200 0.350 0.200 rg
+BT /F2 8 Tf 45.00 330.89 Td ([SPOKEN SCRIPT] WHAT TO SAY \(VERBATIM\):) Tj ET
+0.250 0.650 0.350 rg
+45.00 279.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 314.89 Td (Hello everyone. Welcome to the demonstration of Saksham_DAA, an AI teaching assistant built) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 301.89 Td (specifically for the Design and Analysis of Algorithms \(DAA\), grounded directly in the) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 288.89 Td (definitive textbook: Introduction to Algorithms \(CLRS\).) Tj ET
+0.250 0.650 0.350 rg
+45.00 232.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 267.89 Td (Standard large language models often struggle with rigorous algorithmic queries -- they) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 254.89 Td (hallucinate loop invariants, confuse asymptotic bounds, or output broken pseudocode. In this) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 241.89 Td (project, I addressed this problem through two complementary tracks:) Tj ET
+0.250 0.650 0.350 rg
+45.00 198.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 220.89 Td (First: Engineering a custom Transformer language model from scratch in PyTorch to) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 207.89 Td (understand textbook tokenization, causal self-attention, and auto-regressive training.) Tj ET
+0.250 0.650 0.350 rg
+45.00 151.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 186.89 Td (Second: Designing a high-precision Retrieval-Augmented Generation \(RAG\) system using local) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 173.89 Td (LLMs through Ollama, ensuring every response is strictly factual, verified, and backed by) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 160.89 Td (textbook citations.) Tj ET
+0.910 0.940 0.990 rg
+0.750 0.820 0.920 RG
+1 w
+45.00 117.89 505.28 24.00 re
+B
+0.150 0.400 0.900 rg
+45.00 117.89 4.00 24.00 re
+f
+0.100 0.180 0.350 rg
+BT /F2 9.5 Tf 57.00 124.89 Td (ACT 2: CUSTOM TRANSFORMER FROM SCRATCH) Tj ET
+0.150 0.450 0.850 rg
+BT /F2 8.5 Tf 430.28 124.89 Td (0:45 - 2:00 \(75s\)) Tj ET
+0.950 0.980 1.000 rg
+0.700 0.850 0.950 RG
+1 w
+45.00 48.89 505.28 59.00 re
+B
+0.020 0.450 0.700 rg
+BT /F2 8 Tf 55.00 94.89 Td ([SCREEN CUE] WHAT TO SHOW ON SCREEN:) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 81.89 Td (* Switch to VS Code. Show tokenizer.py, highlighting the 16,932 vocabulary creation.) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 68.89 Td (* Switch tab to create_dataset.py, showing block_size = 128 and tensor construction.) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 55.89 Td (* Switch to model.py, slowly scrolling past SelfAttention with the causal mask and SakshamDAA class.) Tj ET
+0.82 0.85 0.90 RG 0.75 w 45.00 43.00 m 550.28 43.00 l S
+BT /F1 7.5 Tf 0.4 0.45 0.55 rg 45.00 33.00 Td (Saksham_DAA  --  5-Minute Presentation Video Script) Tj ET
+BT /F2 7.5 Tf 0.2 0.4 0.8 rg 500.28 33.00 Td (Page 1 of 3) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Length 6395 >>
+stream
+0.200 0.350 0.200 rg
+BT /F2 8 Tf 45.00 786.89 Td ([SPOKEN SCRIPT] WHAT TO SAY \(VERBATIM\):) Tj ET
+0.250 0.650 0.350 rg
+45.00 748.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 770.89 Td (We begin with the foundational engineering. In extract_text.py, we extracted the clean text) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 757.89 Td (from the CLRS PDF.) Tj ET
+0.250 0.650 0.350 rg
+45.00 688.89 3.00 56.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 736.89 Td (In tokenizer.py, instead of using a pre-packaged library, I built a custom word and) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 723.89 Td (punctuation tokenizer tailored to algorithmic terminology and mathematical operators. This) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 710.89 Td (built a vocabulary of over 16,900 tokens, including special tokens like PAD, UNK, BOS, and) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 697.89 Td (EOS.) Tj ET
+0.250 0.650 0.350 rg
+45.00 641.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 676.89 Td (In create_dataset.py, we formatted the tokenized textbook into paired input and target) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 663.89 Td (sequences using a 128-token sliding context window for next-token prediction, saving the) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 650.89 Td (training tensors.) Tj ET
+0.250 0.650 0.350 rg
+45.00 607.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 629.89 Td (Here in model.py is our neural network architecture: SakshamDAA. It is a custom) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 616.89 Td (decoder-only Transformer built in PyTorch.) Tj ET
+0.250 0.650 0.350 rg
+45.00 534.89 3.00 69.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 595.89 Td (Notice our self-attention module: it applies a causal upper-triangular mask to guarantee) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 582.89 Td (the auto-regressive property -- tokens can only attend to previous positions, never future) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 569.89 Td (ones. Combined with learned positional embeddings, feedforward blocks, and layer) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 556.89 Td (normalization, this forms our complete generative model, trained using AdamW and) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 543.89 Td (cross-entropy loss in train.py.) Tj ET
+0.910 0.940 0.990 rg
+0.750 0.820 0.920 RG
+1 w
+45.00 500.89 505.28 24.00 re
+B
+0.150 0.400 0.900 rg
+45.00 500.89 4.00 24.00 re
+f
+0.100 0.180 0.350 rg
+BT /F2 9.5 Tf 57.00 507.89 Td (ACT 3: KNOWLEDGE BASE & OLLAMA RAG) Tj ET
+0.150 0.450 0.850 rg
+BT /F2 8.5 Tf 430.28 507.89 Td (2:00 - 3:15 \(75s\)) Tj ET
+0.950 0.980 1.000 rg
+0.700 0.850 0.950 RG
+1 w
+45.00 444.89 505.28 46.00 re
+B
+0.020 0.450 0.700 rg
+BT /F2 8 Tf 55.00 477.89 Td ([SCREEN CUE] WHAT TO SHOW ON SCREEN:) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 464.89 Td (* In VS Code, briefly open build_knowledge_base.py and show knowledge_base.json.) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 451.89 Td (* Switch to ask_ollama.py, pointing out the SYSTEM_PROMPT and _request\(\) Ollama API call.) Tj ET
+0.200 0.350 0.200 rg
+BT /F2 8 Tf 45.00 424.89 Td ([SPOKEN SCRIPT] WHAT TO SAY \(VERBATIM\):) Tj ET
+0.250 0.650 0.350 rg
+45.00 386.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 408.89 Td (While building a Transformer from scratch gives complete architectural transparency,) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 395.89 Td (mastering complex proofs and multi-step algorithm design requires billions of parameters.) Tj ET
+0.250 0.650 0.350 rg
+45.00 352.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 374.89 Td (To achieve production-grade academic accuracy, we built Phase 2: Retrieval-Augmented) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 361.89 Td (Generation.) Tj ET
+0.250 0.650 0.350 rg
+45.00 305.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 340.89 Td (In build_knowledge_base.py, we indexed the textbook into semantically structured chunks) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 327.89 Td (tagged with Chapter numbers, Section names, and Content Types such as algorithm, proof, or) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 314.89 Td (definition.) Tj ET
+0.250 0.650 0.350 rg
+45.00 258.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 293.89 Td (In ask_ollama.py, when a user asks a question, our query engine uses BM25 relevance ranking) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 280.89 Td (to find the top matching textbook excerpts and injects them into an instruction-tuned system) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 267.89 Td (prompt.) Tj ET
+0.250 0.650 0.350 rg
+45.00 211.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 246.89 Td (We then connect to Ollama running locally -- executing models like Qwen 2.5 or Llama 3) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 233.89 Td (entirely offline. This eliminates API latency, safeguards privacy, and strictly bounds model) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 220.89 Td (generation to the textbook content.) Tj ET
+0.910 0.940 0.990 rg
+0.750 0.820 0.920 RG
+1 w
+45.00 177.89 505.28 24.00 re
+B
+0.150 0.400 0.900 rg
+45.00 177.89 4.00 24.00 re
+f
+0.100 0.180 0.350 rg
+BT /F2 9.5 Tf 57.00 184.89 Td (ACT 4: LIVE WEB DEMONSTRATION) Tj ET
+0.150 0.450 0.850 rg
+BT /F2 8.5 Tf 430.28 184.89 Td (3:15 - 4:30 \(75s\)) Tj ET
+0.950 0.980 1.000 rg
+0.700 0.850 0.950 RG
+1 w
+45.00 95.89 505.28 72.00 re
+B
+0.020 0.450 0.700 rg
+BT /F2 8 Tf 55.00 154.89 Td ([SCREEN CUE] WHAT TO SHOW ON SCREEN:) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 141.89 Td (* Switch to browser \(http://localhost:8000\). Click 'Settings' to show model and chapter dropdowns.) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 128.89 Td (* Click the suggestion button: 'Explain the partition step of quicksort'.) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 115.89 Td (* Watch the real-time stream; point the cursor at the Section 7.1 citation.) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 102.89 Td (* Type a second question: 'How does Dijkstra algorithm work and when does it fail?' and hit Send.) Tj ET
+0.82 0.85 0.90 RG 0.75 w 45.00 43.00 m 550.28 43.00 l S
+BT /F1 7.5 Tf 0.4 0.45 0.55 rg 45.00 33.00 Td (Saksham_DAA  --  5-Minute Presentation Video Script) Tj ET
+BT /F2 7.5 Tf 0.2 0.4 0.8 rg 500.28 33.00 Td (Page 2 of 3) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Length 3924 >>
+stream
+0.200 0.350 0.200 rg
+BT /F2 8 Tf 45.00 786.89 Td ([SPOKEN SCRIPT] WHAT TO SAY \(VERBATIM\):) Tj ET
+0.250 0.650 0.350 rg
+45.00 761.89 3.00 17.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 770.89 Td (Now let us see the full system in action through our custom web interface.) Tj ET
+0.250 0.650 0.350 rg
+45.00 727.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 749.89 Td (Under the Settings drawer, we can switch between local Ollama models, adjust the number of) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 736.89 Td (context chunks retrieved, or isolate queries to specific chapters.) Tj ET
+0.250 0.650 0.350 rg
+45.00 706.89 3.00 17.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 715.89 Td (Let us ask a core algorithm question: Explain the partition step of quicksort.) Tj ET
+0.250 0.650 0.350 rg
+45.00 659.89 3.00 43.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 694.89 Td (Notice how the response streams instantly in real-time. Instead of generic pseudocode, it) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 681.89 Td (specifically presents the Lomuto partition algorithm from CLRS, explains the loop) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 668.89 Td (invariants, and explicitly cites Chapter 7, Section 7.1.) Tj ET
+0.250 0.650 0.350 rg
+45.00 599.89 3.00 56.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 647.89 Td (Now let us test an edge case: How does Dijkstra algorithm work and when does it fail? The) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 634.89 Td (assistant immediately explains the greedy choice property, references min-priority queues,) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 621.89 Td (and correctly highlights why negative edge weights break the relaxation property, again) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 608.89 Td (citing Section 24.3.) Tj ET
+0.910 0.940 0.990 rg
+0.750 0.820 0.920 RG
+1 w
+45.00 565.89 505.28 24.00 re
+B
+0.150 0.400 0.900 rg
+45.00 565.89 4.00 24.00 re
+f
+0.100 0.180 0.350 rg
+BT /F2 9.5 Tf 57.00 572.89 Td (ACT 5: CONCLUSION & FUTURE SCOPE) Tj ET
+0.150 0.450 0.850 rg
+BT /F2 8.5 Tf 430.28 572.89 Td (4:30 - 5:00 \(30s\)) Tj ET
+0.950 0.980 1.000 rg
+0.700 0.850 0.950 RG
+1 w
+45.00 522.89 505.28 33.00 re
+B
+0.020 0.450 0.700 rg
+BT /F2 8 Tf 55.00 542.89 Td ([SCREEN CUE] WHAT TO SHOW ON SCREEN:) Tj ET
+0.150 0.250 0.380 rg
+BT /F3 8.5 Tf 59.00 529.89 Td (* Return to the main overview, showing the full system stack \(codebase + browser\).) Tj ET
+0.200 0.350 0.200 rg
+BT /F2 8 Tf 45.00 502.89 Td ([SPOKEN SCRIPT] WHAT TO SAY \(VERBATIM\):) Tj ET
+0.250 0.650 0.350 rg
+45.00 477.89 3.00 17.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 486.89 Td (To wrap up, Saksham_DAA demonstrates two vital sides of AI development:) Tj ET
+0.250 0.650 0.350 rg
+45.00 443.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 465.89 Td (First, deep foundational mastery by implementing a PyTorch Transformer architecture, custom) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 452.89 Td (tokenization, and causal attention from scratch.) Tj ET
+0.250 0.650 0.350 rg
+45.00 409.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 431.89 Td (Second, practical engineering by building a structured knowledge base and local RAG) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 418.89 Td (pipeline with Ollama to eradicate hallucinations and deliver verified academic assistance.) Tj ET
+0.250 0.650 0.350 rg
+45.00 375.89 3.00 30.00 re
+f
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 397.89 Td (Future work includes fine-tuning lightweight quantized models directly on our algorithm QA) Tj ET
+0.100 0.120 0.160 rg
+BT /F1 8.8 Tf 57.00 384.89 Td (pairs and integrating LaTeX mathematical rendering. Thank you!) Tj ET
+0.82 0.85 0.90 RG 0.75 w 45.00 43.00 m 550.28 43.00 l S
+BT /F1 7.5 Tf 0.4 0.45 0.55 rg 45.00 33.00 Td (Saksham_DAA  --  5-Minute Presentation Video Script) Tj ET
+BT /F2 7.5 Tf 0.2 0.4 0.8 rg 500.28 33.00 Td (Page 3 of 3) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000230 00000 n 
+0000000332 00000 n 
+0000000437 00000 n 
+0000000589 00000 n 
+0000000742 00000 n 
+0000000895 00000 n 
+0000009042 00000 n 
+0000015490 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+19467
+%%EOF

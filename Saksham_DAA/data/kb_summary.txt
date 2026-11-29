@@ -1,0 +1,95 @@
+======================================================================
+KNOWLEDGE BASE SUMMARY
+======================================================================
+Total chunks: 1246
+Total words:  558,343
+Avg chunk:    448 words
+
+─── By Content Type ───
+  algorithm       :  697 chunks
+  narrative       :  198 chunks
+  theorem         :  154 chunks
+  example         :  104 chunks
+  exercise        :   45 chunks
+  proof           :   38 chunks
+  problem         :   10 chunks
+
+─── By Part ───
+  I Foundations                                      :  154 chunks
+  II Sorting and Order Statistics                    :   87 chunks
+  III Data Structures                                :   95 chunks
+  IV Advanced Design and Analysis Techniques         :  124 chunks
+  Preface                                            :    1 chunks
+  V Advanced Data Structures                         :   61 chunks
+  VI Graph Algorithms                                :  196 chunks
+  VII Selected Topics                                :  528 chunks
+
+─── By Chapter ───
+       Preface                                            :    1 chunks
+  Ch  1: The Role of Algorithms in Computing              :   12 chunks
+  Ch  2: Getting Started                                  :   35 chunks
+  Ch  3: Characterizing Running Times                     :   26 chunks
+  Ch  4: Divide-and-Conquer                               :   50 chunks
+  Ch  5: Probabilistic Analysis and Randomized Algorithms :   31 chunks
+  Ch  6: Heapsort                                         :   19 chunks
+  Ch  7: Quicksort                                        :   21 chunks
+  Ch  8: Sorting in Linear Time                           :   21 chunks
+  Ch  9: Medians and Order Statistics                     :   26 chunks
+  Ch 10: Elementary Data Structures                       :   16 chunks
+  Ch 11: Hash Tables                                      :   37 chunks
+  Ch 12: Binary Search Trees                              :   14 chunks
+  Ch 13: Red-Black Trees                                  :   28 chunks
+  Ch 14: Dynamic Programming                              :   58 chunks
+  Ch 15: Greedy Algorithms                                :   35 chunks
+  Ch 16: Amortized Analysis                               :   31 chunks
+  Ch 17: Augmenting Data Structures                       :   17 chunks
+  Ch 18: B-Trees                                          :   21 chunks
+  Ch 19: Data Structures for Disjoint Sets                :   23 chunks
+  Ch 20: Elementary Graph Algorithms                      :   35 chunks
+  Ch 21: Minimum Spanning Trees                           :   17 chunks
+  Ch 22: Single-Source Shortest Paths                     :   43 chunks
+  Ch 23: All-Pairs Shortest Paths                         :   24 chunks
+  Ch 24: Maximum Flow                                     :   33 chunks
+  Ch 25: Matchings in Bipartite Graphs                    :   44 chunks
+  Ch 26: Parallel Algorithms                              :   47 chunks
+  Ch 27: Online Algorithms                                :   33 chunks
+  Ch 28: Matrix Operations                                :   25 chunks
+  Ch 29: Linear Programming                               :   26 chunks
+  Ch 30: Polynomials and the FFT                          :   22 chunks
+  Ch 31: Number-Theoretic Algorithms                      :   54 chunks
+  Ch 32: String Matching                                  :   54 chunks
+  Ch 33: Machine-Learning Algorithms                      :   41 chunks
+  Ch 34: NP-Completeness                                  :   62 chunks
+  Ch 35: Approximation Algorithms                         :  164 chunks
+
+─── Top 30 Topics (by chunk frequency) ───
+  graph                                    :  356 chunks
+  running time                             :  313 chunks
+  array                                    :  223 chunks
+  matrix                                   :  180 chunks
+  BST                                      :  142 chunks
+  probability                              :  118 chunks
+  prim                                     :  115 chunks
+  recurrence                               :  115 chunks
+  shortest path                            :  114 chunks
+  sorting                                  :   90 chunks
+  binary search                            :   78 chunks
+  divide-and-conquer                       :   76 chunks
+  heap                                     :   74 chunks
+  NP-complete                              :   73 chunks
+  queue                                    :   72 chunks
+  RSA                                      :   70 chunks
+  greedy                                   :   70 chunks
+  binary search tree                       :   67 chunks
+  dynamic programming                      :   64 chunks
+  polynomial time                          :   62 chunks
+  approximation algorithm                  :   55 chunks
+  hash table                               :   55 chunks
+  insertion sort                           :   51 chunks
+  merge sort                               :   51 chunks
+  red-black tree                           :   49 chunks
+  linear programming                       :   48 chunks
+  parallel algorithm                       :   47 chunks
+  linked list                              :   45 chunks
+  hash function                            :   45 chunks
+  quicksort                                :   44 chunks
